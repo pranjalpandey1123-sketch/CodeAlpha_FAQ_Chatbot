@@ -1,0 +1,28 @@
+{
+  "faqs": [
+    {
+      "question": "What is Artificial Intelligence?",
+      "answer": "Artificial Intelligence is a branch of computer science that enables machines to perform tasks that normally require human intelligence."
+    },
+    {
+      "question": "What is Machine Learning?",
+      "answer": "Machine Learning is a subset of AI that allows computers to learn from data and improve their performance without being explicitly programmed."
+    },
+    {
+      "question": "What is Deep Learning?",
+      "answer": "Deep Learning is a subset of Machine Learning that uses neural networks with multiple layers to learn complex patterns."
+    },
+    {
+      "question": "What is NLP?",
+      "answer": "Natural Language Processing is a branch of AI that helps computers understand, interpret and generate human language."
+    },
+    {
+      "question": "What is Generative AI?",
+      "answer": "Generative AI is a type of artificial intelligence that can create new content such as text, images, audio and code."
+    },
+    {
+      "question": "What is a chatbot?",
+      "answer": "A chatbot is a software application that communicates with users through text or voice using predefined rules or AI."
+    }
+  ]
+}
