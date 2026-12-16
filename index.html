@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090b16">
+    <title>AskAI | Intelligent FAQ Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+        <div class="brand">
+            <div class="brand-logo">✳</div>
+            <span>ask<span class="brand-accent">ai</span></span>
+        </div>
+
+        <button class="new-chat" id="new-chat">
+            <span>＋</span> New conversation
+        </button>
+
+        <div class="nav-heading">WORKSPACE</div>
+
+        <div class="nav-link active">
+            <span>✧</span> AI Assistant
+        </div>
+        <div class="nav-link">
+            <span>◷</span> Chat history
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="profile">
+                <div class="profile-avatar">AI</div>
+                <div>
+                    <strong>AskAI Assistant</strong>
+                    <small>FAQ Workspace</small>
+                </div>
+            </div>
+            <div class="version">POWERED BY FLASK · v1.0</div>
+        </div>
+    </aside>
+
+    <main class="main-panel">
+
+        <header class="topbar">
+            <button class="menu-button" id="menu-button" aria-label="Toggle sidebar">☰</button>
+
+            <div class="page-heading">
+                <span class="page-title">AI Assistant</span>
+                <span class="page-subtitle">Your intelligent FAQ companion</span>
+            </div>
+
+            <div class="online-status">
+                <span class="online-dot"></span>
+                <span>Online</span>
+            </div>
+        </header>
+
+        <section class="conversation" id="chat-box">
+
+            <div class="welcome-screen" id="welcome-screen">
+
+                <div class="orb-wrap">
+                    <div class="orb-ring ring-one"></div>
+                    <div class="orb-ring ring-two"></div>
+                    <div class="orb">✳</div>
+                </div>
+
+                <div class="eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    YOUR AI-POWERED ASSISTANT
+                </div>
+
+                <h1>
+                    Ask anything.<br>
+                    <span>Discover more.</span>
+                </h1>
+
+                <p class="welcome-description">
+                    Get clear, helpful answers to your questions.<br>
+                    Let's make finding information effortless.
+                </p>
+
+                <div class="suggestion-grid">
+
+                    <button class="suggestion-card" data-question="What is Artificial Intelligence?">
+                        <span class="suggestion-icon purple">✧</span>
+                        <span class="suggestion-text">
+                            <strong>What is AI?</strong>
+                            <small>Explore artificial intelligence</small>
+                        </span>
+                        <span class="card-arrow">↗</span>
+                    </button>
+
+                    <button class="suggestion-card" data-question="What is Machine Learning?">
+                        <span class="suggestion-icon blue">⌘</span>
+                        <span class="suggestion-text">
+                            <strong>Machine Learning</strong>
+                            <small>Understand how machines learn</small>
+                        </span>
+                        <span class="card-arrow">↗</span>
+                    </button>
+
+                    <button class="suggestion-card" data-question="What is Deep Learning?">
+                        <span class="suggestion-icon cyan">◈</span>
+                        <span class="suggestion-text">
+                            <strong>Deep Learning</strong>
+                            <small>Discover neural networks</small>
+                        </span>
+                        <span class="card-arrow">↗</span>
+                    </button>
+
+                    <button class="suggestion-card" data-question="What can you do?">
+                        <span class="suggestion-icon pink">✦</span>
+                        <span class="suggestion-text">
+                            <strong>Explore features</strong>
+                            <small>See what I can help with</small>
+                        </span>
+                        <span class="card-arrow">↗</span>
+                    </button>
+
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="composer-area">
+            <div class="composer">
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Message AskAI..."
+                    autocomplete="off"
+                >
+                <button id="send-btn" aria-label="Send message">
+                    <span>↑</span>
+                </button>
+            </div>
+
+            <p class="disclaimer">
+                ✦ AskAI may occasionally make mistakes. Verify important information.
+            </p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
